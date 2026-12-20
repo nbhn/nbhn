@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" width="1000" height="28" role="img" aria-label="Section divider">
+<defs>
+  <linearGradient id="dL" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1f4767" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#1f4767" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#2a5a80"/>
+  </linearGradient>
+  <linearGradient id="dR" x1="1" y1="0" x2="0" y2="0">
+    <stop offset="0" stop-color="#1f4767" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#1f4767" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#2a5a80"/>
+  </linearGradient>
+  <linearGradient id="dC" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2dd4bf"/>
+    <stop offset="1" stop-color="#4ade80"/>
+  </linearGradient>
+</defs>
+<path d="M 12 14 H 408 L 418 6 H 448 L 458 14 H 487" fill="none" stroke="url(#dL)" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M 988 14 H 592 L 582 6 H 552 L 542 14 H 513" fill="none" stroke="url(#dR)" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M 458 14 H 542" fill="none" stroke="#1f4767" stroke-width="0" />
+<circle cx="500" cy="14" r="8" fill="#081221" stroke="url(#dC)" stroke-width="2"/>
+<circle cx="500" cy="14" r="2.8" fill="#4ade80"/>
+</svg>

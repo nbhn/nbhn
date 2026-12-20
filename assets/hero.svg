@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-labelledby="heroTitle heroDesc">
+<title id="heroTitle">Nassim Benhalladja — Embedded Systems Engineer &amp; Cybersecurity Enthusiast</title>
+<desc id="heroDesc">Dark circuit-board banner with an animated signal monitor showing analog and digital waveforms.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060c15"/>
+    <stop offset="0.55" stop-color="#0a1526"/>
+    <stop offset="1" stop-color="#071120"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#4ade80" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#f8fafc"/>
+    <stop offset="0.55" stop-color="#99f6e4"/>
+    <stop offset="1" stop-color="#4ade80"/>
+  </linearGradient>
+  <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.55"/>
+    <stop offset="0.3" stop-color="#1b3a52"/>
+    <stop offset="0.7" stop-color="#1b3a52"/>
+    <stop offset="1" stop-color="#4ade80" stop-opacity="0.45"/>
+  </linearGradient>
+  <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#2dd4bf" stop-opacity="0.09"/>
+    <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 L 0 40" fill="none" stroke="#10233a" stroke-width="1" opacity="0.55"/>
+    <circle cx="0" cy="0" r="1.1" fill="#1e415f" opacity="0.85"/>
+  </pattern>
+  <clipPath id="roundClip"><rect x="4" y="4" width="1272" height="372" rx="22"/></clipPath>
+  <clipPath id="panelClip"><rect x="812" y="108" width="402" height="204" rx="8"/></clipPath>
+  <clipPath id="typeClip"><rect x="84" y="194" width="690" height="34"><animate attributeName="width" from="0" to="690" begin="0.7s" dur="1.5s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" keyTimes="0;1"/></rect></clipPath>
+  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2.6" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>
+  text { font-family: ui-monospace,'SFMono-Regular','Cascadia Code','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace; }
+  .flow { animation: flow 6s linear infinite; }
+  @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -100; } }
+  .wave-a { animation: scrollA 5s linear infinite; }
+  @keyframes scrollA { to { transform: translateX(-140px); } }
+  .wave-d { animation: scrollD 2.8s linear infinite; }
+  @keyframes scrollD { to { transform: translateX(-70px); } }
+  .scan { animation: scan 6s linear infinite; }
+  @keyframes scan { from { transform: translateX(0); } to { transform: translateX(420px); } }
+  .caret { animation: caret 1.05s steps(1,end) infinite; animation-delay: 0.2s; }
+  @keyframes caret { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+  .led { animation: led 2.6s ease-in-out infinite; }
+  @keyframes led { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  .panel { filter: drop-shadow(0 0 26px rgba(45,212,191,0.14)); }
+  @media (prefers-reduced-motion: reduce) {
+    .flow, .wave-a, .wave-d, .scan, .led, .caret { animation: none; }
+  }
+</style>
+
+<!-- background -->
+<g clip-path="url(#roundClip)">
+  <rect x="4" y="4" width="1272" height="372" fill="url(#bg)"/>
+  <circle cx="150" cy="-30" r="430" fill="url(#glowA)"/>
+  <circle cx="1180" cy="420" r="400" fill="url(#glowB)"/>
+  <rect x="4" y="4" width="1272" height="372" fill="url(#grid)"/>
+  <path d="M 4 56 H 196 L 224 28 H 520 L 548 56 H 742" fill="none" stroke="#16344e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M 4 56 H 196 L 224 28 H 520 L 548 56 H 742" pathLength="100" fill="none" stroke="#2dd4bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 90" filter="url(#softGlow)" style="animation-duration:7.0s;animation-delay:-0.0s"/><circle cx="742" cy="56" r="6" fill="#081221" stroke="#2a5a80" stroke-width="2"/><circle cx="742" cy="56" r="2.2" fill="#2dd4bf"/><path d="M 770 26 H 940 L 964 50 H 1276" fill="none" stroke="#16344e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M 770 26 H 940 L 964 50 H 1276" pathLength="100" fill="none" stroke="#4ade80" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 92" filter="url(#softGlow)" style="animation-duration:6.2s;animation-delay:-1.6s"/><circle cx="770" cy="26" r="6" fill="#081221" stroke="#2a5a80" stroke-width="2"/><circle cx="770" cy="26" r="2.2" fill="#2dd4bf"/><path d="M 1050 322 V 336 L 1076 362 H 1276" fill="none" stroke="#16344e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M 1050 322 V 336 L 1076 362 H 1276" pathLength="100" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 91" filter="url(#softGlow)" style="animation-duration:6.4s;animation-delay:-3.0s"/><circle cx="1050" cy="322" r="6" fill="#081221" stroke="#2a5a80" stroke-width="2"/><circle cx="1050" cy="322" r="2.2" fill="#2dd4bf"/>
+</g>
+<rect x="4" y="4" width="1272" height="372" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+
+<!-- identity block -->
+<text x="64" y="94" font-size="15" font-weight="700" letter-spacing="2.2"><tspan fill="#2dd4bf">&gt;_</tspan><tspan fill="#4ade80"> EMBEDDED SYSTEMS × CYBERSECURITY</tspan></text>
+<text x="62" y="172" font-size="62" font-weight="700" letter-spacing="-1.5" fill="url(#nameGrad)">Nassim Benhalladja</text>
+
+<rect class="caret" x="64" y="197" width="11" height="24" rx="2" fill="#2dd4bf"/>
+<g clip-path="url(#typeClip)">
+  <text x="86" y="217" font-size="20" fill="#d7e3f0">Embedded Systems Engineer · Cybersecurity Enthusiast</text>
+</g>
+
+<rect x="64" y="244" width="112" height="34" rx="17" fill="#0c1a2c" stroke="#204763" stroke-width="1.2"/><circle cx="84" cy="261.0" r="4" fill="#2dd4bf"/><text x="95" y="266" font-size="14.5" fill="#d5e2ef">Algeria</text><rect x="188" y="244" width="259" height="34" rx="17" fill="#0c1a2c" stroke="#204763" stroke-width="1.2"/><text x="204" y="266" font-size="14.5" fill="#d5e2ef">Qareeb.io · Edge AI &amp; IoT</text><rect x="459" y="244" width="220" height="34" rx="17" fill="#0c1a2c" stroke="#204763" stroke-width="1.2"/><circle class="led" cx="479" cy="261.0" r="4" fill="#4ade80"/><text x="490" y="266" font-size="14.5" fill="#d5e2ef">Open to collaborate</text>
+
+<text x="64" y="338" font-size="15.5" letter-spacing="0.2"><tspan fill="#2dd4bf">sense()</tspan><tspan fill="#3d5f7d">  →  </tspan><tspan fill="#7dd3fc">transmit()</tspan><tspan fill="#3d5f7d">  →  </tspan><tspan fill="#4ade80">decide()</tspan><tspan fill="#3d5f7d">  →  </tspan><tspan fill="#fbbf24">act()</tspan></text>
+
+<!-- signal monitor panel -->
+<g class="panel">
+  <rect x="806" y="64" width="414" height="252" rx="16" fill="#081221" stroke="#1f4767" stroke-width="1.5"/>
+</g>
+<text x="824" y="94" font-size="13.5" font-weight="600" letter-spacing="2" fill="#7c93ab">SIG MONITOR</text>
+<circle class="led" cx="1150" cy="89.5" r="4" fill="#4ade80"/>
+<text x="1203" y="94" font-size="13.5" font-weight="600" letter-spacing="2" fill="#86efac" text-anchor="end">LIVE</text>
+<line x1="822" y1="106" x2="1204" y2="106" stroke="#16324b" stroke-width="1.2"/>
+
+<g clip-path="url(#panelClip)">
+  <line x1="812" y1="108" x2="812" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="860" y1="108" x2="860" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="908" y1="108" x2="908" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="956" y1="108" x2="956" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="1004" y1="108" x2="1004" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="1052" y1="108" x2="1052" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="1100" y1="108" x2="1100" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="1148" y1="108" x2="1148" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="1196" y1="108" x2="1196" y2="312" stroke="#0f2740" stroke-width="1"/><line x1="812" y1="108" x2="1214" y2="108" stroke="#0f2740" stroke-width="1"/><line x1="812" y1="142" x2="1214" y2="142" stroke="#0f2740" stroke-width="1"/><line x1="812" y1="176" x2="1214" y2="176" stroke="#0f2740" stroke-width="1"/><line x1="812" y1="210" x2="1214" y2="210" stroke="#0f2740" stroke-width="1"/><line x1="812" y1="244" x2="1214" y2="244" stroke="#0f2740" stroke-width="1"/><line x1="812" y1="278" x2="1214" y2="278" stroke="#0f2740" stroke-width="1"/><line x1="812" y1="312" x2="1214" y2="312" stroke="#0f2740" stroke-width="1"/>
+  <rect class="scan" x="812" y="108" width="110" height="204" fill="url(#scanGrad)"/>
+  <text x="824" y="128" font-size="11.5" font-weight="600" letter-spacing="1" fill="#2dd4bf" opacity="0.85">CH1</text>
+  <text x="824" y="230" font-size="11.5" font-weight="600" letter-spacing="1" fill="#4ade80" opacity="0.85">CH2</text>
+  <g class="wave-a">
+    <path d="M 812.0 142.2 L 816.0 140.4 L 820.0 141.1 L 824.0 144.6 L 828.0 150.9 L 832.0 159.1 L 836.0 168.0 L 840.0 176.3 L 844.0 182.8 L 848.0 186.8 L 852.0 188.5 L 856.0 188.5 L 860.0 187.6 L 864.0 187.1 L 868.0 187.7 L 872.0 189.7 L 876.0 192.9 L 880.0 196.3 L 884.0 198.9 L 888.0 199.6 L 892.0 197.5 L 896.0 192.5 L 900.0 185.2 L 904.0 176.4 L 908.0 167.7 L 912.0 160.2 L 916.0 154.9 L 920.0 152.0 L 924.0 151.3 L 928.0 151.9 L 932.0 152.7 L 936.0 152.8 L 940.0 151.5 L 944.0 148.8 L 948.0 145.4 L 952.0 142.2 L 956.0 140.4 L 960.0 141.1 L 964.0 144.6 L 968.0 150.9 L 972.0 159.1 L 976.0 168.0 L 980.0 176.3 L 984.0 182.8 L 988.0 186.8 L 992.0 188.5 L 996.0 188.5 L 1000.0 187.6 L 1004.0 187.1 L 1008.0 187.7 L 1012.0 189.7 L 1016.0 192.9 L 1020.0 196.3 L 1024.0 198.9 L 1028.0 199.6 L 1032.0 197.5 L 1036.0 192.5 L 1040.0 185.2 L 1044.0 176.4 L 1048.0 167.7 L 1052.0 160.2 L 1056.0 154.9 L 1060.0 152.0 L 1064.0 151.3 L 1068.0 151.9 L 1072.0 152.7 L 1076.0 152.8 L 1080.0 151.5 L 1084.0 148.8 L 1088.0 145.4 L 1092.0 142.2 L 1096.0 140.4 L 1100.0 141.1 L 1104.0 144.6 L 1108.0 150.9 L 1112.0 159.1 L 1116.0 168.0 L 1120.0 176.3 L 1124.0 182.8 L 1128.0 186.8 L 1132.0 188.5 L 1136.0 188.5 L 1140.0 187.6 L 1144.0 187.1 L 1148.0 187.7 L 1152.0 189.7 L 1156.0 192.9 L 1160.0 196.3 L 1164.0 198.9 L 1168.0 199.6 L 1172.0 197.5 L 1176.0 192.5 L 1180.0 185.2 L 1184.0 176.4 L 1188.0 167.7 L 1192.0 160.2 L 1196.0 154.9 L 1200.0 152.0 L 1204.0 151.3 L 1208.0 151.9 L 1212.0 152.7 L 1216.0 152.8 L 1220.0 151.5 L 1224.0 148.8 L 1228.0 145.4 L 1232.0 142.2 L 1236.0 140.4 L 1240.0 141.1 L 1244.0 144.6 L 1248.0 150.9 L 1252.0 159.1 L 1256.0 168.0 L 1260.0 176.3 L 1264.0 182.8 L 1268.0 186.8 L 1272.0 188.5 L 1276.0 188.5 L 1280.0 187.6 L 1284.0 187.1 L 1288.0 187.7 L 1292.0 189.7 L 1296.0 192.9 L 1300.0 196.3 L 1304.0 198.9 L 1308.0 199.6 L 1312.0 197.5 L 1316.0 192.5 L 1320.0 185.2 L 1324.0 176.4 L 1328.0 167.7 L 1332.0 160.2 L 1336.0 154.9 L 1340.0 152.0 L 1344.0 151.3 L 1348.0 151.9 L 1352.0 152.7 L 1356.0 152.8 L 1360.0 151.5 L 1364.0 148.8 L 1368.0 145.4 L 1372.0 142.2" fill="none" stroke="#2dd4bf" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" filter="url(#softGlow)"/>
+  </g>
+  <g class="wave-d">
+    <path d="M 812 270 H 847 V 238 H 882 V 270 H 917 V 238 H 952 V 270 H 987 V 238 H 1022 V 270 H 1057 V 238 H 1092 V 270 H 1127 V 238 H 1162 V 270 H 1197 V 238 H 1232 V 270 H 1267 V 238 H 1302 V 270 " fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#softGlow)"/>
+  </g>
+</g>
+</svg>
